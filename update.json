@@ -1,6 +1,6 @@
 {
-  "version": "0.3.2",
-  "notes": "Automatic updates. End-stop check uses the window rule (open >= 200, closed <= 920-950).",
-  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.3.2/VGT-Tool-NG-Setup-0.3.2.exe", "sha256": "51ffc1250cac2e8b48270873b16b1ab01435a65b53c7cbb123426efe99382123" },
-  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.3.2/VGT-Tool-NG-0.3.2-macOS-AppleSilicon-app.zip", "sha256": "b37bb65bc7050394f051f4b92452a810528c1a77f7909a5345aaed3a8acaf67a" }
+  "version": "0.3.3",
+  "notes": "Fixes the missing heading in message boxes (e.g. \"You're up to date\").",
+  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.3.3/VGT-Tool-NG-Setup-0.3.3.exe", "sha256": "6bc4847c29ade1ed90d1c4125c21deaf99f2831429491c3cae19dce88b71c001" },
+  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.3.3/VGT-Tool-NG-0.3.3-macOS-AppleSilicon-app.zip", "sha256": "4b5ef6eced6868b7743f9acfe01d4cb971468b4533046f5592c1d69dd240d913" }
 }
