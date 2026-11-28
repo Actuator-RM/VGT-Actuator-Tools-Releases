@@ -1,6 +1,6 @@
 {
-  "version": "0.6.0",
-  "notes": "New: 'Why won't it work?' troubleshooter (power, CAN wiring, communication, calibration, movement, with likely cause and what to do). New CAN monitor tab: every frame sent and received, translated, with periods, gaps, bus error state and CSV export. Supply power (W) tile and power in reports. More accurate live data: voltage and current from one supply measurement where supported, garbled readings rejected, stale values dimmed, current plotted at the moment it was measured. Fixed clipped tab names.",
-  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.6.0/VGT-Tool-NG-Setup-0.6.0.exe", "sha256": "4cff715cca0798daff831d58348bdefed814243da412470a64835bff8932b3ce" },
-  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.6.0/VGT-Tool-NG-0.6.0-macOS-AppleSilicon-app.zip", "sha256": "63b6aa562b1c7dcdbcc5b0bcd13ba784b496f060b3231af7cd68ac581e7f434d" }
+  "version": "0.6.1",
+  "notes": "CAN monitor: Pause now freezes the bus line, table and trace together; new LAST SEEN column lines each message up with the trace's time column.",
+  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.6.1/VGT-Tool-NG-Setup-0.6.1.exe", "sha256": "9f3f2019f454775dccb18cb4f3c9bc81873a57f17b2f5f6091fa1898b0b75889" },
+  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.6.1/VGT-Tool-NG-0.6.1-macOS-AppleSilicon-app.zip", "sha256": "a97983859b930a34715bde59447c7d992f036fef54ef1e6d8d2d2f08543630dd" }
 }
