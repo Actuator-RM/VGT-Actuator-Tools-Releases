@@ -1,6 +1,6 @@
 {
-  "version": "0.4.0",
-  "notes": "New experimental tests: Full report (two runs with a power cycle, then approval), Learn, Continuous movement, Microstep and Span stress. New Actuator history tab with the event log, temperature histogram and code lists. Print a pass label after approval. These tests are not yet verified on a real actuator.",
-  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.4.0/VGT-Tool-NG-Setup-0.4.0.exe", "sha256": "4024464eb58ee2878f2d9c04fe2069ca2a879cfe98debe84fb3d29eb00b60ebe" },
-  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.4.0/VGT-Tool-NG-0.4.0-macOS-AppleSilicon-app.zip", "sha256": "13531f5e331fe213ae1dc7781dad4f7ce40c2271d98868cc1b20881be2bc9548" }
+  "version": "0.5.0",
+  "notes": "New: USB power supply support (Kiprim DC310S / Owon SPE first, plus Korad, Riden and SCPI supplies). Live supply current and voltage on screen and on the chart, current and voltage in every report, automatic power cycle between full reports, an over-current cut-off, and a new Voltage sweep test.",
+  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.5.0/VGT-Tool-NG-Setup-0.5.0.exe", "sha256": "e29fa88dd7e3514e838aaa6c0cb0a856095d3b6ec38ba98a83b539e5876cd621" },
+  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.5.0/VGT-Tool-NG-0.5.0-macOS-AppleSilicon-app.zip", "sha256": "e3dd0718c71d9ab9972e16295874857d8483810821a8f206ec289c9e48d42409" }
 }
