@@ -1,6 +1,6 @@
 {
-  "version": "0.5.1",
-  "notes": "New look: tests grouped into Install, Approve and Diagnostics, big live readouts for position, target, supply voltage and current, cleaner buttons and header. The window now adapts to any size, from a small laptop or tablet window to a large monitor.",
-  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.5.1/VGT-Tool-NG-Setup-0.5.1.exe", "sha256": "6d4218781f35e0a2f5f8fd7e37b904ceb6c68af371333d8fb8431e2382bea018" },
-  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.5.1/VGT-Tool-NG-0.5.1-macOS-AppleSilicon-app.zip", "sha256": "b04a6e42fa496369cce8e239e1bd6ff062dc1b4b2d390d41b84a8b9253696283" }
+  "version": "0.6.0",
+  "notes": "New: 'Why won't it work?' troubleshooter (power, CAN wiring, communication, calibration, movement, with likely cause and what to do). New CAN monitor tab: every frame sent and received, translated, with periods, gaps, bus error state and CSV export. Supply power (W) tile and power in reports. More accurate live data: voltage and current from one supply measurement where supported, garbled readings rejected, stale values dimmed, current plotted at the moment it was measured. Fixed clipped tab names.",
+  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.6.0/VGT-Tool-NG-Setup-0.6.0.exe", "sha256": "4cff715cca0798daff831d58348bdefed814243da412470a64835bff8932b3ce" },
+  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.6.0/VGT-Tool-NG-0.6.0-macOS-AppleSilicon-app.zip", "sha256": "63b6aa562b1c7dcdbcc5b0bcd13ba784b496f060b3231af7cd68ac581e7f434d" }
 }
