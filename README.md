@@ -1,11 +1,9 @@
-# VGT Tool NG – releases
+# VGT Tool NG – downloads
 
 Installers for VGT Tool NG (Holset VGT actuator install, calibration and test over PCAN).
 
-Download the latest version from the **Releases** page:
+- **Windows:** `releases/v<version>/VGT-Tool-NG-Setup-<version>.exe`
+- **Mac (Apple Silicon):** `releases/v<version>/VGT-Tool-NG-<version>-macOS-AppleSilicon-app.zip`
 
-- **Windows:** `VGT-Tool-NG-Setup-<version>.exe`
-- **Mac (Apple Silicon):** `VGT-Tool-NG-<version>-macOS-AppleSilicon.dmg`
-
-Once installed, the app checks this page for new versions and updates itself.
-`update.json` on each release is the feed the app reads; don't remove it.
+`update.json` is the feed the app reads to update itself. Don't rename or remove it.
+Latest version: see `update.json`.
