@@ -1,6 +1,6 @@
 {
-  "version": "0.6.1",
-  "notes": "CAN monitor: Pause now freezes the bus line, table and trace together; new LAST SEEN column lines each message up with the trace's time column.",
-  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.6.1/VGT-Tool-NG-Setup-0.6.1.exe", "sha256": "9f3f2019f454775dccb18cb4f3c9bc81873a57f17b2f5f6091fa1898b0b75889" },
-  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.6.1/VGT-Tool-NG-0.6.1-macOS-AppleSilicon-app.zip", "sha256": "a97983859b930a34715bde59447c7d992f036fef54ef1e6d8d2d2f08543630dd" }
+  "version": "0.6.2",
+  "notes": "Power supply: the Port box is now a list that updates by itself (with names like USB-SERIAL CH340), a magnifier button finds the supply on any port, and the app connects by itself when the supply is plugged in. More reliable serial communication on Windows.",
+  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.6.2/VGT-Tool-NG-Setup-0.6.2.exe", "sha256": "9a32d0186b4cc73b28c322e31e05faa8f95604f82c3132ae87767514fa45cc4a" },
+  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.6.2/VGT-Tool-NG-0.6.2-macOS-AppleSilicon-app.zip", "sha256": "af42e274b9a27af61b963402ef37e1c3bca4748af047eb1f52a270b6fa11dcd5" }
 }
