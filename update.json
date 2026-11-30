@@ -1,6 +1,6 @@
 {
-  "version": "0.6.2",
-  "notes": "Power supply: the Port box is now a list that updates by itself (with names like USB-SERIAL CH340), a magnifier button finds the supply on any port, and the app connects by itself when the supply is plugged in. More reliable serial communication on Windows.",
-  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.6.2/VGT-Tool-NG-Setup-0.6.2.exe", "sha256": "9a32d0186b4cc73b28c322e31e05faa8f95604f82c3132ae87767514fa45cc4a" },
-  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.6.2/VGT-Tool-NG-0.6.2-macOS-AppleSilicon-app.zip", "sha256": "af42e274b9a27af61b963402ef37e1c3bca4748af047eb1f52a270b6fa11dcd5" }
+  "version": "0.6.3",
+  "notes": "Live CAN card on Install & test, beside Checks and Log (the CAN monitor tab stays for the full trace and CSV). Voltage sweep now sits beside Span stress; Why won't it work? has its own row.",
+  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.6.3/VGT-Tool-NG-Setup-0.6.3.exe", "sha256": "c4143c67a94f7a3ea3efd2d978d72be487b619ddfab9ba603f00f331efecdd26" },
+  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.6.3/VGT-Tool-NG-0.6.3-macOS-AppleSilicon-app.zip", "sha256": "be1659cc9c84fee89c60d70c8534355521abdc6ec3ed4f8ff2b155dd8bf30ee1" }
 }
