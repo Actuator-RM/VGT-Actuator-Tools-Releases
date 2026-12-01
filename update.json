@@ -1,6 +1,6 @@
 {
-  "version": "0.6.5",
-  "notes": "New Applications tab: which engines and years use each actuator part number (researched from public sources, reference only), and a 'Used on' line in the Actuator panel.",
-  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.6.5/VGT-Tool-NG-Setup-0.6.5.exe", "sha256": "62415c9fd8ec6f157a1dd95742a5a626adca2b4c0be25aff125662f2f9263dee" },
-  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.6.5/VGT-Tool-NG-0.6.5-macOS-AppleSilicon-app.zip", "sha256": "b68aa595891994bf43662c7f85a1fe738800123b807c5a11471789b9b14eba9f" }
+  "version": "0.6.6",
+  "notes": "The actuator now always gets a 'Used on' answer: its own row, a clearly labelled estimate from the firmware family and frame, or an entry you save yourself (Applications tab). Frame size is detected automatically per actuator (part number, your earlier pick, or the stored span) and explained under the limits.",
+  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.6.6/VGT-Tool-NG-Setup-0.6.6.exe", "sha256": "14485215721323e550fa250b23478d2224ac46756bf5cf93455f91df4b826320" },
+  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.6.6/VGT-Tool-NG-0.6.6-macOS-AppleSilicon-app.zip", "sha256": "a15b4aa1b4457f98d2a796bfca5734f31ba6a49460f34ad3cb598a0d1280fae6" }
 }
