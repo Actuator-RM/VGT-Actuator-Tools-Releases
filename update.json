@@ -1,6 +1,6 @@
 {
-  "version": "0.6.7",
-  "notes": "Tidier Install & test screen: test groups fill the width, tiles line up with the cards below, resizable side panel (drag its edge), Display size setting (80-150 %, Ctrl +/-), and a live Temperature tile whose colour follows the heat up to 150 °C with a red outline above the profile limit. Over-temperature CAN flags now use the profile's limit and name heat as the cause.",
-  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.6.7/VGT-Tool-NG-Setup-0.6.7.exe", "sha256": "49ce3dffc1f680bba45a497ad92baed188703cbeb5a2678c2e9b9d19b0a78320" },
-  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.6.7/VGT-Tool-NG-0.6.7-macOS-AppleSilicon-app.zip", "sha256": "3a502b683607386db6c4801539c42fd3d850439b38f42b84a2a28918bedd1ecf" }
+  "version": "0.6.8",
+  "notes": "0.6.8: the app notices when the actuator is switched off or swapped while connected and reads the new unit (the previous unit's data is cleared). Bench unit label 06443632 (reports HW 5638679 / 5638645, SWORDFSH, 24 V only) is in the Applications table. A unit on the wrong supply voltage for its rating is flagged. Unknown firmware programs can be tested by choosing their limits. Serial number also shown in decimal.",
+  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.6.8/VGT-Tool-NG-Setup-0.6.8.exe", "sha256": "8a69881f1b9dfea2c388955e1f3aab578ded4c2ac363182bbe12ee570ad0251d" },
+  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.6.8/VGT-Tool-NG-0.6.8-macOS-AppleSilicon-app.zip", "sha256": "f01434a6f527d9847e44e5b16358fe445cbe1ddcd32d3047d1fdfb519b02d972" }
 }
