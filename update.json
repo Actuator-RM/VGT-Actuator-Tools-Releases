@@ -1,6 +1,6 @@
 {
-  "version": "0.6.4",
-  "notes": "Voltage fixed: a 12 V / 24 V dual-rated unit on a 13.5 V supply no longer shows 26.4 V. The voltage check now uses the bench supply when connected and cross-checks the actuator's own reading. CAN card and CAN monitor colour abnormal frames (red fault, amber warning) and name the likely origin. Chart no longer clips traces at 0 and 1000. CAN monitor headers stay visible while scrolling.",
-  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.6.4/VGT-Tool-NG-Setup-0.6.4.exe", "sha256": "ddab87e48d0d4382dd486be6ede9deea5c619614065fa6291e797c9919bdbc67" },
-  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.6.4/VGT-Tool-NG-0.6.4-macOS-AppleSilicon-app.zip", "sha256": "6865e8789aa701a90803ff716da6afc5bbe81bcb9049fc6a594cfe955955835f" }
+  "version": "0.6.5",
+  "notes": "New Applications tab: which engines and years use each actuator part number (researched from public sources, reference only), and a 'Used on' line in the Actuator panel.",
+  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.6.5/VGT-Tool-NG-Setup-0.6.5.exe", "sha256": "62415c9fd8ec6f157a1dd95742a5a626adca2b4c0be25aff125662f2f9263dee" },
+  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.6.5/VGT-Tool-NG-0.6.5-macOS-AppleSilicon-app.zip", "sha256": "b68aa595891994bf43662c7f85a1fe738800123b807c5a11471789b9b14eba9f" }
 }
