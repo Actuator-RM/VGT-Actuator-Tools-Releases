@@ -1,6 +1,6 @@
 {
-  "version": "0.6.9",
-  "notes": "0.6.9: the full report now says which cycle is next (1 or 2) on its button, in the log and in the result banner. With a manual power cycle the app explains the next step, notices when the actuator restarts and offers to start cycle 2. Approval reads 'passed both cycles (1 and 2)'.",
-  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.6.9/VGT-Tool-NG-Setup-0.6.9.exe", "sha256": "21c375a50d3613b949b3141702c4b77dea60c544d2f10813db3f623c49601fdb" },
-  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.6.9/VGT-Tool-NG-0.6.9-macOS-AppleSilicon-app.zip", "sha256": "7be0b5c1cbff4a1c29d9f54613f263af9794815e76c728b09faca80ff086d52d" }
+  "version": "0.7.0",
+  "notes": "0.7.0: Cal span and Span check tiles beside Voltage / Current / Power. Side panel shows lifetime min temperature and calibrated span, and labels the stored temperature (raw byte shown). Temperature tile shows this session's min-max. New Copy values button copies the actuator's key values for your records.",
+  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.7.0/VGT-Tool-NG-Setup-0.7.0.exe", "sha256": "daf38a5ba551bfd6ab26ace713d9797ee46e37ab5fe54bb666c06545bb3dde8c" },
+  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.7.0/VGT-Tool-NG-0.7.0-macOS-AppleSilicon-app.zip", "sha256": "3ecb1c0a683ce69a2ce1dd23a0adb457df5ea445bb0f54d645dd74fdb005843d" }
 }
