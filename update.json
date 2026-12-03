@@ -1,6 +1,6 @@
 {
-  "version": "0.7.2",
-  "notes": "0.7.2: fixes a false FAIL. The byte read as the voltage rating is really a power-on counter, so the same unit showed as 12 V only, 24 V only or dual and some tests failed on a 13.5 V supply. The supply now decides the system. Tidier Actuator panel (grouped, numbers first), 'Why won't it work?' is off after a pass, and failed reports are flagged in red with a 'what failed' box.",
-  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.7.2/VGT-Tool-NG-Setup-0.7.2.exe", "sha256": "5e848b240b542a454d3b54b12b315acfcb0558a189ad749eb23dba2188f4f8af" },
-  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.7.2/VGT-Tool-NG-0.7.2-macOS-AppleSilicon-app.zip", "sha256": "2473906b5048a36edbd528b07f6dceaf580bf412f47d6246093c09aef391e397" }
+  "version": "0.7.3",
+  "notes": "0.7.3: fixes Learn (and the tests after it) failing inside the full report while passing on its own. Right after the span check the actuator is still driving back to rest, and its voltage reading jumps around while the motor runs; the tests now wait until it has stopped before reading it, and with a bench supply connected an unsteady actuator reading is only a warning. The 'what failed' box no longer lists old-code notes.",
+  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.7.3/VGT-Tool-NG-Setup-0.7.3.exe", "sha256": "ece93cbffaf20c66b39bcdd35688c43029b2443e6399c3d9754454e2b4714506" },
+  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.7.3/VGT-Tool-NG-0.7.3-macOS-AppleSilicon-app.zip", "sha256": "15ed1865027ebe8c1c4a0924e03c63b0a3d5c9746a0db9b1bed2305ae9ae3c06" }
 }
