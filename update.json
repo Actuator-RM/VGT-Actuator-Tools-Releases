@@ -1,6 +1,6 @@
 {
-  "version": "0.7.0",
-  "notes": "0.7.0: Cal span and Span check tiles beside Voltage / Current / Power. Side panel shows lifetime min temperature and calibrated span, and labels the stored temperature (raw byte shown). Temperature tile shows this session's min-max. New Copy values button copies the actuator's key values for your records.",
-  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.7.0/VGT-Tool-NG-Setup-0.7.0.exe", "sha256": "daf38a5ba551bfd6ab26ace713d9797ee46e37ab5fe54bb666c06545bb3dde8c" },
-  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.7.0/VGT-Tool-NG-0.7.0-macOS-AppleSilicon-app.zip", "sha256": "3ecb1c0a683ce69a2ce1dd23a0adb457df5ea445bb0f54d645dd74fdb005843d" }
+  "version": "0.7.1",
+  "notes": "0.7.1: the full report keeps both span checks (cycle 1 / cycle 2 and their difference). Each span check is flagged red when the measured span is outside the window of the actuator's product type (frame and program), in the tile, the log, Copy values and the approved report.",
+  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.7.1/VGT-Tool-NG-Setup-0.7.1.exe", "sha256": "05280a0c69b7101fcfc223e6f4062aecec8e2d34b3a3e142ccf16fdeb6dfa9f2" },
+  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.7.1/VGT-Tool-NG-0.7.1-macOS-AppleSilicon-app.zip", "sha256": "ccefa7109de04e8fea4bf54354a8dd0ab2f4f9f58b815622e057a67818033f36" }
 }
