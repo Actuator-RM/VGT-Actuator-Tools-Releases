@@ -1,6 +1,6 @@
 {
-  "version": "0.7.3",
-  "notes": "0.7.3: fixes Learn (and the tests after it) failing inside the full report while passing on its own. Right after the span check the actuator is still driving back to rest, and its voltage reading jumps around while the motor runs; the tests now wait until it has stopped before reading it, and with a bench supply connected an unsteady actuator reading is only a warning. The 'what failed' box no longer lists old-code notes.",
-  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.7.3/VGT-Tool-NG-Setup-0.7.3.exe", "sha256": "ece93cbffaf20c66b39bcdd35688c43029b2443e6399c3d9754454e2b4714506" },
-  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.7.3/VGT-Tool-NG-0.7.3-macOS-AppleSilicon-app.zip", "sha256": "15ed1865027ebe8c1c4a0924e03c63b0a3d5c9746a0db9b1bed2305ae9ae3c06" }
+  "version": "0.7.4",
+  "notes": "0.7.4: fixes the full report failing Learn on 'Supply voltage 16.29 V'. When the motor brakes after a move, the bench supply is pushed up for a moment (it cannot absorb the current the motor sends back). The voltage check now uses only supply readings taken with the actuator at rest (median of half a second) and re-checks before failing. The 'what failed' box no longer lists the span-check note.",
+  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.7.4/VGT-Tool-NG-Setup-0.7.4.exe", "sha256": "84d06dd29bbe20889bd46d8222f7134bf88cdb6cc85abc9b2a62bfa6f369f226" },
+  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.7.4/VGT-Tool-NG-0.7.4-macOS-AppleSilicon-app.zip", "sha256": "95405bbd2bef5390c0ccc5f44645f2fd311f9e78e1525d7fc8d81bdda13f1ec1" }
 }
