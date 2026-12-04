@@ -1,6 +1,6 @@
 {
-  "version": "0.7.5",
-  "notes": "New Units & applications tab: record each actuator you reverse engineer (OEM units first, marked OEM REVERSE ENGINEERED with the OEM's name). Each record keeps the label and vehicle details you type plus everything the app read and measured: identity, frame, stored and measured span, voltage and current, history, event codes, CAN IDs and undecoded memory. Import from saved reports and export to CSV.",
-  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.7.5/VGT-Tool-NG-Setup-0.7.5.exe", "sha256": "7361817c3659dd71db48f3a3463a6ae697571d3b1fafafe28a936aa7a14bb196" },
-  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.7.5/VGT-Tool-NG-0.7.5-macOS-AppleSilicon-app.zip", "sha256": "b61e4bd7a30b476d13d268fcf53e671f304a15001e6438b3cc889779f709b191" }
+  "version": "0.7.6",
+  "notes": "Fixes the window freezing (macOS 'not responding') when the supply output is switched, the supply is disconnected or the actuator goes off and on: the log no longer re-draws thousands of lines for every new line, and supply and CAN adapter calls no longer run on the window's thread. The full log is also saved daily in the app's data folder (logs/).",
+  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.7.6/VGT-Tool-NG-Setup-0.7.6.exe", "sha256": "209d42876a3720ee792d4b07262ccf272016660279f51f0042bed79219479e3c" },
+  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.7.6/VGT-Tool-NG-0.7.6-macOS-AppleSilicon-app.zip", "sha256": "8df8913a4abf19ff87a263376069058f9cf52eaba74f9f00d9dac271273837b0" }
 }
