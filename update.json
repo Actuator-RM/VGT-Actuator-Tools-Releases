@@ -1,6 +1,6 @@
 {
-  "version": "0.7.9",
-  "notes": "The Actuator panel hides SW PN and Boot on actuators whose firmware cannot report them (such as MADRID), instead of showing n/a.",
-  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.7.9/VGT-Tool-NG-Setup-0.7.9.exe", "sha256": "769b3c093aa82a07a663c8e18736a54db380f522444846a16290be5816104af3" },
-  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.7.9/VGT-Tool-NG-0.7.9-macOS-AppleSilicon-app.zip", "sha256": "81a6cd7c528b952e60cbd1b473cfaf03bfb6a2824e0ef49a72e3bc07ccc83cb7" }
+  "version": "0.8.0",
+  "notes": "Failed steps now say what to check, in plain language (checks list, result banner and report viewer). Every run also saves a printable PDF report with a chart of each step; older reports get one with Open PDF on the Reports tab. New Daily summary (Reports tab): units tested on a day, their latest result and the totals, as CSV for Excel. Fixes the power supply not connecting with 'Value does not fall within the expected range' on the Mac: the port is retried, and if it still fails the app says what to do.",
+  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.8.0/VGT-Tool-NG-Setup-0.8.0.exe", "sha256": "b08c3063b40333dc8dcc99ab0d7380134b5883a1974e676f7421cb3549cef670" },
+  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.8.0/VGT-Tool-NG-0.8.0-macOS-AppleSilicon-app.zip", "sha256": "77880f41e40ff12249b3a963adfd1515dc2c3e2a26c3b8ef0ad9b8cf29e57010" }
 }
