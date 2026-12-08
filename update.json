@@ -1,6 +1,13 @@
 {
-  "version": "0.8.0",
-  "notes": "Failed steps now say what to check, in plain language (checks list, result banner and report viewer). Every run also saves a printable PDF report with a chart of each step; older reports get one with Open PDF on the Reports tab. New Daily summary (Reports tab): units tested on a day, their latest result and the totals, as CSV for Excel. Fixes the power supply not connecting with 'Value does not fall within the expected range' on the Mac: the port is retried, and if it still fails the app says what to do.",
-  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.8.0/VGT-Tool-NG-Setup-0.8.0.exe", "sha256": "b08c3063b40333dc8dcc99ab0d7380134b5883a1974e676f7421cb3549cef670" },
-  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.8.0/VGT-Tool-NG-0.8.0-macOS-AppleSilicon-app.zip", "sha256": "77880f41e40ff12249b3a963adfd1515dc2c3e2a26c3b8ef0ad9b8cf29e57010" }
+  "version": "0.8.1",
+  "notes": "0.8.1
+- Power supply: the Output on/off button is now confirmed from the supply's own status and resent up to 3 times. If the supply never confirms, the app says so in a warning and asks you to use the supply's own Output button (before, a lost command left the app showing \"off\" while the supply stayed on).
+- Power supply: when the supply stops answering for 5 readings in a row, the app closes its port and opens it again by itself, and logs it.
+- Power supply: one missed answer no longer switches the KIPRIM to slower separate voltage and current reads for the rest of the session.
+- Only one copy of the app can run at a time (two copies fight over the CAN adapter and the supply's port).
+- Calibrate right after pre-align on MADRID (HE351): no more \"No reply to read Eeprom 0x01B\" error. The actuator is not asked while it is in a calibration state; the supply's reading is used, or the voltage is marked \"not measured\" as a warning.
+- Faster on actuators that go silent while calibrating: reads give up after 2 tries instead of 5 in those states.
+- Actuator history: the Code lists section folds away (closed by default); its buttons and the Limits buttons are one width.",
+  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.8.1/VGT-Tool-NG-Setup-0.8.1.exe", "sha256": "51d83a823efa920e8553bc655368b7c0b556bc0fcd51ee17dfe431084fc51dbe" },
+  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.8.1/VGT-Tool-NG-0.8.1-macOS-AppleSilicon-app.zip", "sha256": "5842da4456a49e793a45d94fbaa7a36b9f93d2844b16716c78ff66254469c498" }
 }
