@@ -1,6 +1,6 @@
 {
-  "version": "0.7.8",
-  "notes": "MADRID (HE351) actuators: Calibrate no longer stops with 'No reply to read Eeprom 0x07A' while the actuator is busy calibrating; it keeps polling the stored stops like the original tool. The serial number is read from EEPROM on firmware without UDS (as the original tool does), and the app no longer spends about 36 s asking such units for their software part number, serial and bootloader, which now show 'n/a'.",
-  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.7.8/VGT-Tool-NG-Setup-0.7.8.exe", "sha256": "bc36a78f49d451aa1f13f88ee1e1e3485f610360b215a842b761696defbcae82" },
-  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.7.8/VGT-Tool-NG-0.7.8-macOS-AppleSilicon-app.zip", "sha256": "80656694bb787f6cda91dacf05dfde524710f6ff98383a446d685885ed6e5fea" }
+  "version": "0.7.9",
+  "notes": "The Actuator panel hides SW PN and Boot on actuators whose firmware cannot report them (such as MADRID), instead of showing n/a.",
+  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.7.9/VGT-Tool-NG-Setup-0.7.9.exe", "sha256": "769b3c093aa82a07a663c8e18736a54db380f522444846a16290be5816104af3" },
+  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.7.9/VGT-Tool-NG-0.7.9-macOS-AppleSilicon-app.zip", "sha256": "81a6cd7c528b952e60cbd1b473cfaf03bfb6a2824e0ef49a72e3bc07ccc83cb7" }
 }
