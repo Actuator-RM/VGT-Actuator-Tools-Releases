@@ -1,13 +1,6 @@
 {
   "version": "0.8.1",
-  "notes": "0.8.1
-- Power supply: the Output on/off button is now confirmed from the supply's own status and resent up to 3 times. If the supply never confirms, the app says so in a warning and asks you to use the supply's own Output button (before, a lost command left the app showing \"off\" while the supply stayed on).
-- Power supply: when the supply stops answering for 5 readings in a row, the app closes its port and opens it again by itself, and logs it.
-- Power supply: one missed answer no longer switches the KIPRIM to slower separate voltage and current reads for the rest of the session.
-- Only one copy of the app can run at a time (two copies fight over the CAN adapter and the supply's port).
-- Calibrate right after pre-align on MADRID (HE351): no more \"No reply to read Eeprom 0x01B\" error. The actuator is not asked while it is in a calibration state; the supply's reading is used, or the voltage is marked \"not measured\" as a warning.
-- Faster on actuators that go silent while calibrating: reads give up after 2 tries instead of 5 in those states.
-- Actuator history: the Code lists section folds away (closed by default); its buttons and the Limits buttons are one width.",
+  "notes": "0.8.1\n- Power supply: the Output on/off button is now confirmed from the supply's own status and resent up to 3 times. If the supply never confirms, the app says so in a warning and asks you to use the supply's own Output button (before, a lost command left the app showing \"off\" while the supply stayed on).\n- Power supply: when the supply stops answering for 5 readings in a row, the app closes its port and opens it again by itself, and logs it.\n- Power supply: one missed answer no longer switches the KIPRIM to slower separate voltage and current reads for the rest of the session.\n- Only one copy of the app can run at a time (two copies fight over the CAN adapter and the supply's port).\n- Calibrate right after pre-align on MADRID (HE351): no more \"No reply to read Eeprom 0x01B\" error. The actuator is not asked while it is in a calibration state; the supply's reading is used, or the voltage is marked \"not measured\" as a warning.\n- Faster on actuators that go silent while calibrating: reads give up after 2 tries instead of 5 in those states.\n- Actuator history: the Code lists section folds away (closed by default); its buttons and the Limits buttons are one width.",
   "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.8.1/VGT-Tool-NG-Setup-0.8.1.exe", "sha256": "51d83a823efa920e8553bc655368b7c0b556bc0fcd51ee17dfe431084fc51dbe" },
   "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.8.1/VGT-Tool-NG-0.8.1-macOS-AppleSilicon-app.zip", "sha256": "5842da4456a49e793a45d94fbaa7a36b9f93d2844b16716c78ff66254469c498" }
 }
