@@ -1,6 +1,6 @@
 {
-  "version": "0.8.6",
-  "notes": "New Graphs window (button above the chart): one panel per test step, oldest at the top, each with its graph and, beside it, the result, every check against its limits, the measured values and the step response of its moves (start delay, time to reach, overshoot, settled error, peak effort). It fills in live and can go on a second screen.\nSpan stress in the Graphs window also shows all runs on top of each other and the measured span and response time of every run against the limits.",
-  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.8.6/VGT-Tool-NG-Setup-0.8.6.exe", "sha256": "26e82e8c2e30509571c121cc5eb6c911c50baf8382cf5438f5395700aa903e07" },
-  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.8.6/VGT-Tool-NG-0.8.6-macOS-AppleSilicon-app.zip", "sha256": "d7540022e760926b5ef308a97756dd7d0d40b90b689ce3ededc92f9dd073f038" }
+  "version": "0.8.7",
+  "notes": "Power supply switched off and on: the app no longer closes, and the supply reconnects by itself.\n- The app waits for the supply's USB port to come back and gives the supply 2.5 s to start before opening it.\n- A port that appears is connected quietly, with retries, and no error dialog.\n- A connect error now lists every baud tried, not only the last one.\n- An internal error no longer closes the app: it is logged and the app keeps running. A crash leaves a crash file in the logs folder, shown at the next start.",
+  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.8.7/VGT-Tool-NG-Setup-0.8.7.exe", "sha256": "c01a81ccd3a0db22668af8b266a35e77e5272b8cd107115be3303535ca030f8d" },
+  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.8.7/VGT-Tool-NG-0.8.7-macOS-AppleSilicon-app.zip", "sha256": "d70e897b7af5af0d5c858d4d4fabbdaf2c9f74a9cf88dea8c4929f089504f49a" }
 }
