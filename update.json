@@ -1,6 +1,6 @@
 {
-  "version": "0.8.5",
-  "notes": "Power supply on the Mac: the serial port is now opened with the system calls directly. After the app quit or the supply was switched off and on, macOS could refuse the port settings (\"Value does not fall within the expected range\") until the USB cable was unplugged; the app now flushes and retries, and uses the port as it is when it is already set up correctly.\nA second program using the supply port now gets a clear \"in use\" message.",
-  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.8.5/VGT-Tool-NG-Setup-0.8.5.exe", "sha256": "d7914686d07e37a89eb60dfbd4d830618f7c0c2c13fa613a185ad44276ec2fc9" },
-  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.8.5/VGT-Tool-NG-0.8.5-macOS-AppleSilicon-app.zip", "sha256": "1a4f68c3d85c8458515f3fd2d76f985da92db5ddc716dccdfb8ac4d7f56dbf87" }
+  "version": "0.8.6",
+  "notes": "New Graphs window (button above the chart): one panel per test step, oldest at the top, each with its graph and, beside it, the result, every check against its limits, the measured values and the step response of its moves (start delay, time to reach, overshoot, settled error, peak effort). It fills in live and can go on a second screen.\nSpan stress in the Graphs window also shows all runs on top of each other and the measured span and response time of every run against the limits.",
+  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.8.6/VGT-Tool-NG-Setup-0.8.6.exe", "sha256": "26e82e8c2e30509571c121cc5eb6c911c50baf8382cf5438f5395700aa903e07" },
+  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.8.6/VGT-Tool-NG-0.8.6-macOS-AppleSilicon-app.zip", "sha256": "d7540022e760926b5ef308a97756dd7d0d40b90b689ce3ededc92f9dd073f038" }
 }
