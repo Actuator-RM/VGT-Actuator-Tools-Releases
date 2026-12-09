@@ -1,6 +1,6 @@
 {
-  "version": "0.8.7",
-  "notes": "Power supply switched off and on: the app no longer closes, and the supply reconnects by itself.\n- The app waits for the supply's USB port to come back and gives the supply 2.5 s to start before opening it.\n- A port that appears is connected quietly, with retries, and no error dialog.\n- A connect error now lists every baud tried, not only the last one.\n- An internal error no longer closes the app: it is logged and the app keeps running. A crash leaves a crash file in the logs folder, shown at the next start.",
-  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.8.7/VGT-Tool-NG-Setup-0.8.7.exe", "sha256": "c01a81ccd3a0db22668af8b266a35e77e5272b8cd107115be3303535ca030f8d" },
-  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.8.7/VGT-Tool-NG-0.8.7-macOS-AppleSilicon-app.zip", "sha256": "d70e897b7af5af0d5c858d4d4fabbdaf2c9f74a9cf88dea8c4929f089504f49a" }
+  "version": "0.8.8",
+  "notes": "Graphs: pin to the main window, zoom and measuring cursors.\n- The graphs window has a Pin to main window button: the step panels become a Test graphs tab next to Install & test (Pop out returns them to a window). Remembered.\n- Drag across any graph to zoom (Ctrl + wheel too), double-click to show all.\n- Click to place cursors A and B: each shows time, position, target, current and effort; B - A gives delta time, delta position and speed. Right-click clears.",
+  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.8.8/VGT-Tool-NG-Setup-0.8.8.exe", "sha256": "0bce9f288cf1a7ceea9c6b6339cc70c59bf11a382ec13502c8aeadf14c0805e3" },
+  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.8.8/VGT-Tool-NG-0.8.8-macOS-AppleSilicon-app.zip", "sha256": "0b9e82071836934350a210ea86f1bd332da2629006111a8bbae27331da3281b9" }
 }
