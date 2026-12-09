@@ -1,6 +1,6 @@
 {
-  "version": "0.8.2",
-  "notes": "0.8.2\n- Reports: Open PDF, Open in Excel (daily summary) and the printed label now open on the Mac. The app asks the system to open the file directly; if it cannot, it says why.",
-  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.8.2/VGT-Tool-NG-Setup-0.8.2.exe", "sha256": "08876d1291b563dbfa696a2a6ce324402b8a9c0e25a8738429e23c3c76823fca" },
-  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.8.2/VGT-Tool-NG-0.8.2-macOS-AppleSilicon-app.zip", "sha256": "2806cba1c59bd072c8cc9bbbe3309f0e9db0a828cbd916e19e24de1ef48bbf65" }
+  "version": "0.8.3",
+  "notes": "0.8.3\n- CAN monitor: Replay trace… plays a saved CAN trace (the .trace.txt saved with each run, or a CSV from Save trace…) back through the monitor, its findings, the live tiles and the chart, at 1× to 30×. Only while not connected; it is marked REPLAY and sends nothing.\n- Limits: SWORDFISH and SWORDFSH were the same program listed twice; now one row (SWORDFSH, the name the firmware reports). Older exported limits files still load.\n- Units & applications: EUROPA 6463632 / 6463633 fitment added from Cummins TSB240168 (MY2024 X12, X15, B6.7). EUROPA test limits stay unknown until there is a source.",
+  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.8.3/VGT-Tool-NG-Setup-0.8.3.exe", "sha256": "77754a27325e23b07cd550103f07e1e054ce8408a9f8f0f2728cdda2d4a87510" },
+  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.8.3/VGT-Tool-NG-0.8.3-macOS-AppleSilicon-app.zip", "sha256": "be7171eab9e81e5adf3c977e097cd424772eb167733208983286a4d6d5b5d80e" }
 }
