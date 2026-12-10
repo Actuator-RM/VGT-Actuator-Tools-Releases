@@ -1,6 +1,6 @@
 {
-  "version": "0.8.9",
-  "notes": "Find PCBA readings (experimental, Diagnostics).\n- Read-only search of the actuator RAM for the board's own supply-voltage and motor-current readings, using the bench supply as the reference.\n- Steps the supply 13.5 / 12 / 15 / 13.5 V and moves the actuator at three rates; about 3 to 5 minutes.\n- Saves a result and a raw-data file in Reports/pcba-readings for analysis.",
-  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.8.9/VGT-Tool-NG-Setup-0.8.9.exe", "sha256": "afc6d077dfaa3e3fe463709278f2176086da44b7927d8dd50014db199b6c6589" },
-  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.8.9/VGT-Tool-NG-0.8.9-macOS-AppleSilicon-app.zip", "sha256": "236036cfe7f360359f50fa5cac55ff5d3603bde6505387f80664208f73a5a49d" }
+  "version": "0.9.0",
+  "notes": "Find PCBA readings now checks first that the actuator follows position commands (if not, it says why and runs only the voltage part).\nIt now searches all three memory areas (E0, F0, D0) instead of F0 only, and skips erased memory.",
+  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.9.0/VGT-Tool-NG-Setup-0.9.0.exe", "sha256": "ce89e37636553286d709901a811eb783a8b4332b1dab98ee3a05fff8ca53d59a" },
+  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.9.0/VGT-Tool-NG-0.9.0-macOS-AppleSilicon-app.zip", "sha256": "f2affbf545a9b2a13ac8957e3bec1dda5234ed4de84e8147cb880470fafb68c9" }
 }
