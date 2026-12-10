@@ -1,6 +1,6 @@
 {
-  "version": "0.9.0",
-  "notes": "Find PCBA readings now checks first that the actuator follows position commands (if not, it says why and runs only the voltage part).\nIt now searches all three memory areas (E0, F0, D0) instead of F0 only, and skips erased memory.",
-  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.9.0/VGT-Tool-NG-Setup-0.9.0.exe", "sha256": "ce89e37636553286d709901a811eb783a8b4332b1dab98ee3a05fff8ca53d59a" },
-  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.9.0/VGT-Tool-NG-0.9.0-macOS-AppleSilicon-app.zip", "sha256": "f2affbf545a9b2a13ac8957e3bec1dda5234ed4de84e8147cb880470fafb68c9" }
+  "version": "0.9.1",
+  "notes": "New PCBA card (experimental) under the live values: the board's own supply-voltage reading next to the bench supply, with its peak, and a hall-sensor check with a fault flag. Mapped for LYSANDER 2.12.8 and EUROPA 2.14.9 so far.\nFind PCBA readings no longer mistakes position counters for current.",
+  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.9.1/VGT-Tool-NG-Setup-0.9.1.exe", "sha256": "ada3c2c16e904bd479b537fc5c71cc7fb14efa5eb650afa468ba8941455d2efe" },
+  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.9.1/VGT-Tool-NG-0.9.1-macOS-AppleSilicon-app.zip", "sha256": "54cce183386455ef803f981552787ceec73f6d2d2c2157e6c1c72d0cac67627d" }
 }
