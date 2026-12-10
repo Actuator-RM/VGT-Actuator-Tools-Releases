@@ -1,6 +1,6 @@
 {
-  "version": "0.8.8",
-  "notes": "Graphs: pin to the main window, zoom and measuring cursors.\n- The graphs window has a Pin to main window button: the step panels become a Test graphs tab next to Install & test (Pop out returns them to a window). Remembered.\n- Drag across any graph to zoom (Ctrl + wheel too), double-click to show all.\n- Click to place cursors A and B: each shows time, position, target, current and effort; B - A gives delta time, delta position and speed. Right-click clears.",
-  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.8.8/VGT-Tool-NG-Setup-0.8.8.exe", "sha256": "0bce9f288cf1a7ceea9c6b6339cc70c59bf11a382ec13502c8aeadf14c0805e3" },
-  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.8.8/VGT-Tool-NG-0.8.8-macOS-AppleSilicon-app.zip", "sha256": "0b9e82071836934350a210ea86f1bd332da2629006111a8bbae27331da3281b9" }
+  "version": "0.8.9",
+  "notes": "Find PCBA readings (experimental, Diagnostics).\n- Read-only search of the actuator RAM for the board's own supply-voltage and motor-current readings, using the bench supply as the reference.\n- Steps the supply 13.5 / 12 / 15 / 13.5 V and moves the actuator at three rates; about 3 to 5 minutes.\n- Saves a result and a raw-data file in Reports/pcba-readings for analysis.",
+  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.8.9/VGT-Tool-NG-Setup-0.8.9.exe", "sha256": "afc6d077dfaa3e3fe463709278f2176086da44b7927d8dd50014db199b6c6589" },
+  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.8.9/VGT-Tool-NG-0.8.9-macOS-AppleSilicon-app.zip", "sha256": "236036cfe7f360359f50fa5cac55ff5d3603bde6505387f80664208f73a5a49d" }
 }
