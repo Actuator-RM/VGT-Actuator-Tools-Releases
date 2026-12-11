@@ -1,6 +1,6 @@
 {
-  "version": "0.9.6",
-  "notes": "0.9.6\n- Board card (PCBA): voltage with its 10 s range, motor current and power estimated from the drive level (± shown; LYSANDER 2.12.8 and SWORDFSH 2.28.2), drive level and lag, hall and travel where mapped. Works without the supply's USB.\n- Inline meter: PZEM-017 DC meter (measure only) in Settings > supply type. Output, power cycle, voltage sweep and PCBA hunt are hidden or disabled with a meter.\n- Layout: one compact action bar (Install, steps, Approve, Label, Abort; diagnostics below), checks/log/CAN always visible, shorter tab names, slimmer side panel, tiles wrap on narrow windows.",
-  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.9.6/VGT-Tool-NG-Setup-0.9.6.exe", "sha256": "f7fa6e8ae34f9dd6571f78b3f52711f5acba577c4a53cbb1e91f59322da3b111" },
-  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.9.6/VGT-Tool-NG-0.9.6-macOS-AppleSilicon-app.zip", "sha256": "c31c25f5a1b55a6475bf3f742aed85c2c849af4b36f67e166862f1f575274418" }
+  "version": "0.9.7",
+  "notes": "0.9.7\n- Fix: after swapping actuators (e.g. SWORDFSH to MADRID) and a power cycle, the new unit is identified again; the board card stops when a unit goes quiet and pauses during identity reads.\n- MADRID 2.9.4 board card: board voltage (E0 0x01B) and estimated current and power (±0.10 A) from the 2026-12-11 hunt.\n- Board card shows on every unit: drive and lag from CAN; voltage/current where mapped.",
+  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.9.7/VGT-Tool-NG-Setup-0.9.7.exe", "sha256": "a332cdf3be78fda9e0b22112252d418afd6c1549ef021b19c6953fbe96f46671" },
+  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.9.7/VGT-Tool-NG-0.9.7-macOS-AppleSilicon-app.zip", "sha256": "67a8443874f7951c289765c053e95300c9d3e6159b34e134beb00321566a0b6d" }
 }
