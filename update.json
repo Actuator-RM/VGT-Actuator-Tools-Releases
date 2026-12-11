@@ -1,6 +1,6 @@
 {
-  "version": "0.9.9",
-  "notes": "0.9.9\n- EUROPA board card now shows an estimated current and power. On EUROPA the current follows motor speed, not the effort byte (+/-0.05 A typical).\n- Hall tile says when the firmware does not report it (EUROPA).",
-  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.9.9/VGT-Tool-NG-Setup-0.9.9.exe", "sha256": "a923f721a905a490422d10167f2c7ced252a2dddc80b25647f68ceb7d0c5b1b8" },
-  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.9.9/VGT-Tool-NG-0.9.9-macOS-AppleSilicon-app.zip", "sha256": "51af2cdc5c8c5664b019ce2c9310bddf0dc6fb5df802ff36a93c9da0b0736c5d" }
+  "version": "0.9.10",
+  "notes": "0.9.10\n- New Duty cycle (Diagnostics): endurance run you control. Patterns: square steps, ramp at a set speed, sine, random targets/speeds/holds for stress. Run for minutes, cycles or continuously. Speed, range, hold and pause change live.\n- Safety stops: no answer, motor off, stall, temperature limit (optional cool-down pause). Optional span check every N minutes to show end-stop drift.\n- Report: cycles, travel, temperature, current avg/peak, settled error, span checks.",
+  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.9.10/VGT-Tool-NG-Setup-0.9.10.exe", "sha256": "8c2325834f75c124eab7a6cf37a070ee535a42f2a11bd700892e1236994ef45c" },
+  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.9.10/VGT-Tool-NG-0.9.10-macOS-AppleSilicon-app.zip", "sha256": "dd0d634faef338477e992fb8fd4b982a952813e15d886f6224fa5c0db02daa40" }
 }
