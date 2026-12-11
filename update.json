@@ -1,6 +1,6 @@
 {
-  "version": "0.9.12",
-  "notes": "Graph: duty-cycle sine and ramp runs no longer draw a \"not reached\" label on every frame. A target that changes again within 0.25 s is a moving set-point, not a step, so it gets no step label.\nNew \"Labels\" selector above the graph: all moves, problems only (not reached, overshoot or settled more than 10 counts off target), or off. Remembered between runs.",
-  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.9.12/VGT-Tool-NG-Setup-0.9.12.exe", "sha256": "fd4a5e90356c26c2b8718048e00529808d0e72eb8dc162f30d6a71c3d6561571" },
-  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.9.12/VGT-Tool-NG-0.9.12-macOS-AppleSilicon-app.zip", "sha256": "520bb49b4cb85667b33d7e690ab07b49c4cdde3e14695c63f394a573e9a14790" }
+  "version": "0.9.13",
+  "notes": "New diagnostic: Friction map. Slow ramp 50 to 950 and back, 3 passes (about a minute). Plots the drive level against position for each direction and finds tight spots in the gear train.\nKnown-good comparison: save a good OEM unit as the reference for its part number, and later units are compared with it position by position (dashed lines on the graph).\nSimulator: new fault Tight spot in the gears, to try it.\nBoard card: current in mA (and amps with its accuracy underneath). The estimated power shows one decimal.",
+  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.9.13/VGT-Tool-NG-Setup-0.9.13.exe", "sha256": "b23158cca18932d4b43f01eeb7622f5c952d947f9882a90d1dc335e9e708ca03" },
+  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.9.13/VGT-Tool-NG-0.9.13-macOS-AppleSilicon-app.zip", "sha256": "294404bf046ffe2ea22c720c9d172e7aeb542ee3a34b288d5818cac7df16ce4e" }
 }
