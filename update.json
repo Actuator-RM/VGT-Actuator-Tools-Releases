@@ -1,6 +1,6 @@
 {
-  "version": "0.9.7",
-  "notes": "0.9.7\n- Fix: after swapping actuators (e.g. SWORDFSH to MADRID) and a power cycle, the new unit is identified again; the board card stops when a unit goes quiet and pauses during identity reads.\n- MADRID 2.9.4 board card: board voltage (E0 0x01B) and estimated current and power (±0.10 A) from the 2026-12-11 hunt.\n- Board card shows on every unit: drive and lag from CAN; voltage/current where mapped.",
-  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.9.7/VGT-Tool-NG-Setup-0.9.7.exe", "sha256": "a332cdf3be78fda9e0b22112252d418afd6c1549ef021b19c6953fbe96f46671" },
-  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.9.7/VGT-Tool-NG-0.9.7-macOS-AppleSilicon-app.zip", "sha256": "67a8443874f7951c289765c053e95300c9d3e6159b34e134beb00321566a0b6d" }
+  "version": "0.9.8",
+  "notes": "0.9.8\n- After a power cycle the CAN adapter re-initialises by itself when the bus stays silent, so the actuator is found again without reconnecting the CAN bus.\n- Fixed: Full install stopped with \"Negating the minimum value...\" when the actuator sat at position 0.\n- Board card: same six tiles on every actuator type; Travel now counted from CAN position for every unit (MADRID included).\n- Drive tile shows motor off / no target instead of 255 and lag -65535.",
+  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.9.8/VGT-Tool-NG-Setup-0.9.8.exe", "sha256": "2f0741f843bf659832cc0644c6d9efe151a1fd87e3d9b3c3c314a0cc418e9d9b" },
+  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.9.8/VGT-Tool-NG-0.9.8-macOS-AppleSilicon-app.zip", "sha256": "93ea643f7c6089a35f0a2eb271d1ba31067c322480f1c89a98a02ec288032781" }
 }
