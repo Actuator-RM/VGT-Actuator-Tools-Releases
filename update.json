@@ -1,6 +1,6 @@
 {
-  "version": "0.9.4",
-  "notes": "0.9.4: Find PCBA readings no longer reads EEPROM addresses from 0x800 up (on SWORDFSH 2.28.2 that switched the motor off), notices when the motor switches itself off during the hunt and power cycles it, and the PCBA card now shows the SWORDFSH 2.28.2 board voltage.",
-  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.9.4/VGT-Tool-NG-Setup-0.9.4.exe", "sha256": "6ceb2e66226a7a5ab68ffbece36f5e90b4854f586dbd0f46c08caa460c9948ce" },
-  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.9.4/VGT-Tool-NG-0.9.4-macOS-AppleSilicon-app.zip", "sha256": "6d976d0d79dc3bfabb45d3f3bdcb9547cef0448035fa96c1044a9c0ee0eda5be" }
+  "version": "0.9.5",
+  "notes": "0.9.5: the PCBA card gets a motor travel counter (SWORDFSH 2.28.2), and Find PCBA readings no longer reads D0 from 0x800 up (on SWORDFSH that switched the motor off). Bench result: the motor current is not in readable memory on LYSANDER, EUROPA or SWORDFSH; the bench supply stays the current reference.",
+  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.9.5/VGT-Tool-NG-Setup-0.9.5.exe", "sha256": "ceedd4cd039ec088008f5a8e8cdea9a1924cab32de636495dd8983b67712da94" },
+  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.9.5/VGT-Tool-NG-0.9.5-macOS-AppleSilicon-app.zip", "sha256": "0c109f0accb03b58fb1ca890eac411f630d8c13a170d7762c990e47e6d841033" }
 }
