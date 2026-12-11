@@ -1,6 +1,6 @@
 {
-  "version": "0.9.2",
-  "notes": "Find PCBA readings no longer loses the run when a firmware (seen on SWORDFSH 2.28.2) stops after a memory read: it notes the address, waits for the actuator, skips the rest of that area and remembers it for that firmware. If the actuator does not come back, what was read so far is still saved.",
-  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.9.2/VGT-Tool-NG-Setup-0.9.2.exe", "sha256": "ee6dae271c9a2fe722e7b6797c4058ba6acd9a10a0f2e2982105ba6357a8f128" },
-  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.9.2/VGT-Tool-NG-0.9.2-macOS-AppleSilicon-app.zip", "sha256": "dd28b89a224760f7a045a02cf1e4e0df71f32b45480e4e9fa8efd19e3171b3f1" }
+  "version": "0.9.3",
+  "notes": "0.9.3: Find PCBA readings keeps the hold command going while it reads memory (a SWORDFSH went silent without it), power cycles the supply output itself when the actuator stops answering, and only skips an address that silenced the unit twice. The app reads the identity again when a unit comes back incomplete after a power cycle.",
+  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.9.3/VGT-Tool-NG-Setup-0.9.3.exe", "sha256": "0808d83137a1355151d450c56540b568de110809385005fb0e0b8f00c9e68638" },
+  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.9.3/VGT-Tool-NG-0.9.3-macOS-AppleSilicon-app.zip", "sha256": "7674e2c95a0a104bbd3a6decea7ff7259481ae59aca0b49d5ca2399febd13f84" }
 }
