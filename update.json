@@ -1,6 +1,6 @@
 {
-  "version": "0.9.1",
-  "notes": "New PCBA card (experimental) under the live values: the board's own supply-voltage reading next to the bench supply, with its peak, and a hall-sensor check with a fault flag. Mapped for LYSANDER 2.12.8 and EUROPA 2.14.9 so far.\nFind PCBA readings no longer mistakes position counters for current.",
-  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.9.1/VGT-Tool-NG-Setup-0.9.1.exe", "sha256": "ada3c2c16e904bd479b537fc5c71cc7fb14efa5eb650afa468ba8941455d2efe" },
-  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.9.1/VGT-Tool-NG-0.9.1-macOS-AppleSilicon-app.zip", "sha256": "54cce183386455ef803f981552787ceec73f6d2d2c2157e6c1c72d0cac67627d" }
+  "version": "0.9.2",
+  "notes": "Find PCBA readings no longer loses the run when a firmware (seen on SWORDFSH 2.28.2) stops after a memory read: it notes the address, waits for the actuator, skips the rest of that area and remembers it for that firmware. If the actuator does not come back, what was read so far is still saved.",
+  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.9.2/VGT-Tool-NG-Setup-0.9.2.exe", "sha256": "ee6dae271c9a2fe722e7b6797c4058ba6acd9a10a0f2e2982105ba6357a8f128" },
+  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.9.2/VGT-Tool-NG-0.9.2-macOS-AppleSilicon-app.zip", "sha256": "dd28b89a224760f7a045a02cf1e4e0df71f32b45480e4e9fa8efd19e3171b3f1" }
 }
