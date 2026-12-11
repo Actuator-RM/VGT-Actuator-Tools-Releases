@@ -1,6 +1,6 @@
 {
-  "version": "0.9.11",
-  "notes": "Units tab fixed: table columns keep their width (the table scrolls sideways instead of squeezing to one letter), normal row height, the record sheet moves below the table on smaller windows, and the applications table no longer overlaps.\nThe log and the CAN trace always show the newest line; they stop following only while you scroll up, and follow again when you scroll back to the bottom.\nNo more false \"voltage does not match the supply\" warnings while the supply ramps up after power-on.\nCAN tab: the messages list gets as much room as the trace.",
-  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.9.11/VGT-Tool-NG-Setup-0.9.11.exe", "sha256": "fb4e48abfb3d7ca86bf717afdd8ab32555ab669a018c20ae5ef5e1f99f1fd827" },
-  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.9.11/VGT-Tool-NG-0.9.11-macOS-AppleSilicon-app.zip", "sha256": "f2af0e30942b2717a8e27c8d9377589bc01e9e046e4ec49002204c7e22b5886f" }
+  "version": "0.9.12",
+  "notes": "Graph: duty-cycle sine and ramp runs no longer draw a \"not reached\" label on every frame. A target that changes again within 0.25 s is a moving set-point, not a step, so it gets no step label.\nNew \"Labels\" selector above the graph: all moves, problems only (not reached, overshoot or settled more than 10 counts off target), or off. Remembered between runs.",
+  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.9.12/VGT-Tool-NG-Setup-0.9.12.exe", "sha256": "fd4a5e90356c26c2b8718048e00529808d0e72eb8dc162f30d6a71c3d6561571" },
+  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.9.12/VGT-Tool-NG-0.9.12-macOS-AppleSilicon-app.zip", "sha256": "520bb49b4cb85667b33d7e690ab07b49c4cdde3e14695c63f394a573e9a14790" }
 }
