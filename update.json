@@ -1,6 +1,6 @@
 {
-  "version": "0.9.3",
-  "notes": "0.9.3: Find PCBA readings keeps the hold command going while it reads memory (a SWORDFSH went silent without it), power cycles the supply output itself when the actuator stops answering, and only skips an address that silenced the unit twice. The app reads the identity again when a unit comes back incomplete after a power cycle.",
-  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.9.3/VGT-Tool-NG-Setup-0.9.3.exe", "sha256": "0808d83137a1355151d450c56540b568de110809385005fb0e0b8f00c9e68638" },
-  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.9.3/VGT-Tool-NG-0.9.3-macOS-AppleSilicon-app.zip", "sha256": "7674e2c95a0a104bbd3a6decea7ff7259481ae59aca0b49d5ca2399febd13f84" }
+  "version": "0.9.4",
+  "notes": "0.9.4: Find PCBA readings no longer reads EEPROM addresses from 0x800 up (on SWORDFSH 2.28.2 that switched the motor off), notices when the motor switches itself off during the hunt and power cycles it, and the PCBA card now shows the SWORDFSH 2.28.2 board voltage.",
+  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.9.4/VGT-Tool-NG-Setup-0.9.4.exe", "sha256": "6ceb2e66226a7a5ab68ffbece36f5e90b4854f586dbd0f46c08caa460c9948ce" },
+  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.9.4/VGT-Tool-NG-0.9.4-macOS-AppleSilicon-app.zip", "sha256": "6d976d0d79dc3bfabb45d3f3bdcb9547cef0448035fa96c1044a9c0ee0eda5be" }
 }
