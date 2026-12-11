@@ -1,6 +1,6 @@
 {
-  "version": "0.9.10",
-  "notes": "0.9.10\n- New Duty cycle (Diagnostics): endurance run you control. Patterns: square steps, ramp at a set speed, sine, random targets/speeds/holds for stress. Run for minutes, cycles or continuously. Speed, range, hold and pause change live.\n- Safety stops: no answer, motor off, stall, temperature limit (optional cool-down pause). Optional span check every N minutes to show end-stop drift.\n- Report: cycles, travel, temperature, current avg/peak, settled error, span checks.",
-  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.9.10/VGT-Tool-NG-Setup-0.9.10.exe", "sha256": "8c2325834f75c124eab7a6cf37a070ee535a42f2a11bd700892e1236994ef45c" },
-  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.9.10/VGT-Tool-NG-0.9.10-macOS-AppleSilicon-app.zip", "sha256": "dd0d634faef338477e992fb8fd4b982a952813e15d886f6224fa5c0db02daa40" }
+  "version": "0.9.11",
+  "notes": "Units tab fixed: table columns keep their width (the table scrolls sideways instead of squeezing to one letter), normal row height, the record sheet moves below the table on smaller windows, and the applications table no longer overlaps.\nThe log and the CAN trace always show the newest line; they stop following only while you scroll up, and follow again when you scroll back to the bottom.\nNo more false \"voltage does not match the supply\" warnings while the supply ramps up after power-on.\nCAN tab: the messages list gets as much room as the trace.",
+  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.9.11/VGT-Tool-NG-Setup-0.9.11.exe", "sha256": "fb4e48abfb3d7ca86bf717afdd8ab32555ab669a018c20ae5ef5e1f99f1fd827" },
+  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.9.11/VGT-Tool-NG-0.9.11-macOS-AppleSilicon-app.zip", "sha256": "f2af0e30942b2717a8e27c8d9377589bc01e9e046e4ec49002204c7e22b5886f" }
 }
