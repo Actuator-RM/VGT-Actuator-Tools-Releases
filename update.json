@@ -1,6 +1,6 @@
 {
-  "version": "0.9.13",
-  "notes": "New diagnostic: Friction map. Slow ramp 50 to 950 and back, 3 passes (about a minute). Plots the drive level against position for each direction and finds tight spots in the gear train.\nKnown-good comparison: save a good OEM unit as the reference for its part number, and later units are compared with it position by position (dashed lines on the graph).\nSimulator: new fault Tight spot in the gears, to try it.\nBoard card: current in mA (and amps with its accuracy underneath). The estimated power shows one decimal.",
-  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.9.13/VGT-Tool-NG-Setup-0.9.13.exe", "sha256": "b23158cca18932d4b43f01eeb7622f5c952d947f9882a90d1dc335e9e708ca03" },
-  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.9.13/VGT-Tool-NG-0.9.13-macOS-AppleSilicon-app.zip", "sha256": "294404bf046ffe2ea22c720c9d172e7aeb542ee3a34b288d5818cac7df16ce4e" }
+  "version": "0.9.14",
+  "notes": "Board card for LYSANDER 2.12.4: voltage (proven on the bench), current and power estimated from the drive level (±40 mA), hall check.\nHW 3788936 is detected as HE3XX (HE300, small magnet) on first connect.",
+  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.9.14/VGT-Tool-NG-Setup-0.9.14.exe", "sha256": "41aa7bdcabe77042c4d76e8b016856941ba0c4547ea0688b915876c19acbf8ed" },
+  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.9.14/VGT-Tool-NG-0.9.14-macOS-AppleSilicon-app.zip", "sha256": "f934a98521cbc32ac3f3a424d371fef5e4dc57e8f3b24851aae7ad853d9f8fb4" }
 }
