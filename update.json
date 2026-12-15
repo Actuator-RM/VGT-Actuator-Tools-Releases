@@ -1,6 +1,6 @@
 {
-  "version": "0.9.14",
-  "notes": "Board card for LYSANDER 2.12.4: voltage (proven on the bench), current and power estimated from the drive level (±40 mA), hall check.\nHW 3788936 is detected as HE3XX (HE300, small magnet) on first connect.",
-  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.9.14/VGT-Tool-NG-Setup-0.9.14.exe", "sha256": "41aa7bdcabe77042c4d76e8b016856941ba0c4547ea0688b915876c19acbf8ed" },
-  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.9.14/VGT-Tool-NG-0.9.14-macOS-AppleSilicon-app.zip", "sha256": "f934a98521cbc32ac3f3a424d371fef5e4dc57e8f3b24851aae7ad853d9f8fb4" }
+  "version": "0.9.15",
+  "notes": "New tests: Power cycle (switches the supply off and on, checks start-up, identity, power-on counter, movement and new event-log codes; a watchdog reset fails), Cal repeat (3 or 5 calibrations, compares the learned stops) and Torque (experimental torque gauge calibration; the board card then shows torque). CAN: 500 kbit/s and automatic bit-rate detection (listen-only). The supply Connect/Disconnect button no longer cuts off. The CAN adapter retries quietly when it drops off USB.",
+  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.9.15/VGT-Tool-NG-Setup-0.9.15.exe", "sha256": "bf7f5f31df28ac1307b31b867e5be0ab2c5befff92f49f409cfb4062f1fce608" },
+  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.9.15/VGT-Tool-NG-0.9.15-macOS-AppleSilicon-app.zip", "sha256": "94086a179d478dfd2e414bbbd027d3867e66b063461e6662af22907565920bcc" }
 }
