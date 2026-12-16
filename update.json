@@ -1,6 +1,6 @@
 {
-  "version": "0.9.20",
-  "notes": "0.9.20\n- IDTech LYS05452 2.12.7 units: board card no longer waits for a map. Their memory replies are not real readings, so voltage and hall show as not readable; current is estimated from motor speed (about ±0.09 A).",
-  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.9.20/VGT-Tool-NG-Setup-0.9.20.exe", "sha256": "4ddecac0ffe9683f861562ea0375438f1ecace76869aabc2a640e9dad50001aa" },
-  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.9.20/VGT-Tool-NG-0.9.20-macOS-AppleSilicon-app.zip", "sha256": "43adeefaa7311f21ad2323ca0c001b31557ca9aa52ea3f913f2e1a907be749c1" }
+  "version": "0.9.21",
+  "notes": "0.9.21: checks from the genuine LYSANDER firmware teardown.\n- Firmware check: compares fixed values with genuine Holset LYSANDER 2.12.2 / 2.12.4 / 2.12.8 and flags copy or modified firmware.\n- Stored calibration: reads the firmware's own calibration-invalid flag (2.12.2 / 2.12.4) and says \"calibrate first\".\n- EEPROM check: warns about blank identity or hours that do not fit the power-on count (possible reflash).\n- Board temperature tile: the chip's own temperature on LYSANDER.",
+  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.9.21/VGT-Tool-NG-Setup-0.9.21.exe", "sha256": "966484cca00d717b928318ceb9e382115b4343391b2437062a05b817f5954f3e" },
+  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.9.21/VGT-Tool-NG-0.9.21-macOS-AppleSilicon-app.zip", "sha256": "d48bcf1954ea5542d71158ff322d01e1f03df3d05b6b8d4190f267d227762ed0" }
 }
