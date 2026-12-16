@@ -1,6 +1,6 @@
 {
-  "version": "0.9.19",
-  "notes": "0.9.19\n- Board card now maps LYSANDER 2.12.2 (HE300 large magnet, HW 3784299): board voltage read from the actuator (0.1 V per count), hall state 1-6 from the actuator, current and power estimated from drive level and motor speed (about ±0.16 A); this firmware has no readable current sensor.",
-  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.9.19/VGT-Tool-NG-Setup-0.9.19.exe", "sha256": "3437f167c32839f0098b16f250fd6a1e2d6c0b3cf7d7a69b67e915c555922c79" },
-  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.9.19/VGT-Tool-NG-0.9.19-macOS-AppleSilicon-app.zip", "sha256": "8285619307d643a59b4a83df7a91fcba6cb43115a2b452498908fb317638ac92" }
+  "version": "0.9.20",
+  "notes": "0.9.20\n- IDTech LYS05452 2.12.7 units: board card no longer waits for a map. Their memory replies are not real readings, so voltage and hall show as not readable; current is estimated from motor speed (about ±0.09 A).",
+  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.9.20/VGT-Tool-NG-Setup-0.9.20.exe", "sha256": "4ddecac0ffe9683f861562ea0375438f1ecace76869aabc2a640e9dad50001aa" },
+  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.9.20/VGT-Tool-NG-0.9.20-macOS-AppleSilicon-app.zip", "sha256": "43adeefaa7311f21ad2323ca0c001b31557ca9aa52ea3f913f2e1a907be749c1" }
 }
