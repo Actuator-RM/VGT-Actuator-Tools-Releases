@@ -1,6 +1,6 @@
 {
-  "version": "0.9.18",
-  "notes": "0.9.18\n- New Diagnostics \"Self-check\": quick check of CAN link, identity reads, supply, stored calibration and full-stroke moves to 1000 and 0, with position, drive and status shown on a miss.\n- Written from scratch from protocol behaviour; contains no network or licence code.",
-  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.9.18/VGT-Tool-NG-Setup-0.9.18.exe", "sha256": "421d0862974bcf67dde6a40c23d4104917788ecd5ad4fca740becf20916cf365" },
-  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.9.18/VGT-Tool-NG-0.9.18-macOS-AppleSilicon-app.zip", "sha256": "40b98473eed4e5dd7c082e68ff622dbd665985de7bbc76a22e8f2e7b81c0834c" }
+  "version": "0.9.19",
+  "notes": "0.9.19\n- Board card now maps LYSANDER 2.12.2 (HE300 large magnet, HW 3784299): board voltage read from the actuator (0.1 V per count), hall state 1-6 from the actuator, current and power estimated from drive level and motor speed (about ±0.16 A); this firmware has no readable current sensor.",
+  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.9.19/VGT-Tool-NG-Setup-0.9.19.exe", "sha256": "3437f167c32839f0098b16f250fd6a1e2d6c0b3cf7d7a69b67e915c555922c79" },
+  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.9.19/VGT-Tool-NG-0.9.19-macOS-AppleSilicon-app.zip", "sha256": "8285619307d643a59b4a83df7a91fcba6cb43115a2b452498908fb317638ac92" }
 }
