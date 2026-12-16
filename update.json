@@ -1,6 +1,6 @@
 {
-  "version": "0.9.17",
-  "notes": "PCBA hunt works on copy and aftermarket boards (e.g. IDTech LYS05452):\n- Learns how many bytes each memory area answers per read (6, 4, 2 or 1) and reads in that size.\n- Notices when the board stops answering all memory reads after one unanswered read, power cycles to recover, then only reads memory that answered.\n- Probes known addresses (RAM event pointer) with 1-byte reads and searches finer around them.\n- Clearer notes in the hunt report on what answered and why.",
-  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.9.17/VGT-Tool-NG-Setup-0.9.17.exe", "sha256": "36beae824cde0d72496d15544496b556177aeab2d25ab6bd635ef411ae6634ec" },
-  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.9.17/VGT-Tool-NG-0.9.17-macOS-AppleSilicon-app.zip", "sha256": "5aa820c165212a214720da555b2e3b0fc2107318a6c6c121c3073e85368d2034" }
+  "version": "0.9.18",
+  "notes": "0.9.18\n- New Diagnostics \"Self-check\": quick check of CAN link, identity reads, supply, stored calibration and full-stroke moves to 1000 and 0, with position, drive and status shown on a miss.\n- Written from scratch from protocol behaviour; contains no network or licence code.",
+  "windows":  { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.9.18/VGT-Tool-NG-Setup-0.9.18.exe", "sha256": "421d0862974bcf67dde6a40c23d4104917788ecd5ad4fca740becf20916cf365" },
+  "macArm64": { "url": "https://raw.githubusercontent.com/Actuator-RM/VGT-Actuator-Tools-Releases/main/releases/v0.9.18/VGT-Tool-NG-0.9.18-macOS-AppleSilicon-app.zip", "sha256": "40b98473eed4e5dd7c082e68ff622dbd665985de7bbc76a22e8f2e7b81c0834c" }
 }
